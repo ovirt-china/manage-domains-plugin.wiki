@@ -1,0 +1,13 @@
+#Pre-Functional Release
+##UI Plugin
+* [x] Create the shell of the plugin [_[2de53cc]_](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/commit/2de53cc21409399278f7b240676792dfb68ae726)
+* [ ] Place the plugin in WebAdmin
+* [ ] Send simple request to the servlet
+* [ ] Receive simple response from the servlet
+
+##Servlet
+* [ ] Create a simple servlet
+* [ ] Send simple response to UI Plugin request
+
+##Documentation
+* [ ] Describe the installation process
