@@ -1,5 +1,6 @@
 #Roadmap
 ##Next Steps
+3. Find where to put the plugin
 3. Create a simple servlet
 4. Connect the plugin with the servlet
 5. Display the list of the domains in the plugin
@@ -14,7 +15,7 @@
 * [engine-manage-domains --help](https://github.com/eayun/UIPlugin-Domain-Name-Management/wiki/engine-manage-domains)
 
 ##UIPlugins in oVirt
-* [Documentaiton about UI Plugin](http://www.ovirt.org/Features/UIPlugins)
+ [Documentaiton about UI Plugin](http://www.ovirt.org/Features/UIPlugins)
 * [Tutorial for UI Plugin](http://www.ovirt.org/Tutorial/UIPlugins/CrashCourse)
 
 ##Java Servlet
