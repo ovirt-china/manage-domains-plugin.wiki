@@ -1,12 +1,9 @@
-#Ressources
-##Engine Manage Domains
-* [Short Documentation about the tool](http://www.ovirt.org/OVirt_engine_tools#engine-manage-domains)
-* [engine-manage-domains --help](https://github.com/eayun/UIPlugin-Domain-Name-Management/wiki/engine-manage-domains)
+# Introduction
 
-##UIPlugins in oVirt
- [Documentaiton about UI Plugin](http://www.ovirt.org/Features/UIPlugins)
-* [Tutorial for UI Plugin](http://www.ovirt.org/Tutorial/UIPlugins/CrashCourse)
+The Engine-Manage-Domains Plugin is a UI Plugin for oVirt. It integrates an Authentification Domains Controller in oVirt's WebAdmin. It permits users to add/edit/delete/validate/list Authentication Domains without using Command-line Interface.
 
-##Java Servlet
-* [Servlet Article on Wikipedia](http://en.wikipedia.org/wiki/Java_Servlet)
-* [Oracle tutorial about servlet setup](http://docs.oracle.com/cd/E13222_01/wls/docs92/webapp/configureservlet.html)
+This plugin is developped to be integrated in EayunOS v4.1 as a customer request.
+
+See the progression on the [Roadmap](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Roadmap).
+
+Check the [Ressources](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Ressources) we used to develop it.
