@@ -6,7 +6,7 @@
 * [ ] Receive simple response from the servlet
 
 ##Servlet
-* [x] Create a simple servlet
+* [x] Create a simple servlet [_[699a3789d0]_](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/commit/699a3789d000d0138312db22cc2b6ec144aae31d)
 * [ ] Send simple response to UI Plugin request
 
 ##Documentation
