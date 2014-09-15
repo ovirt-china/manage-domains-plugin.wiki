@@ -1,9 +1,12 @@
-Using this tool it is possible to add/edit/delete/validate/list authentication domains to serve as resource for users authenticating to oVirt engine. 
+_We have taken the output of the command `engine-manage-domains --help` and made it a bit more readable to help us develop the plugin._
 
-## USAGE
+# Introduction
+Using the `engine-manage-domains` tool it is possible to add/edit/delete/validate/list authentication domains to serve as resource for users authenticating to oVirt engine. 
+
+# USAGE
 `engine-manage-domains -action=ACTION [-domain=DOMAIN -provider=PROVIDER -user=USER -passwordFile=PASSWORD_FILE -interactive -configFile=PATH -addPermissions -forceDelete -ldapServers=LDAP_SERVERS] -report`
 
-## Where:
+# Where:
 * **ACTION** action to perform (add/edit/delete/validate/list). See details below.
 * **DOMAIN** _(mandatory for add, edit and delete)_ the domain you wish to perform the action on.
 * **PROVIDER** _(mandatory for add, optional for edit)_ the LDAP provider type of server used for the domain. Among the supported providers IPA, RHDS, ITDS, ActiveDirectory and OpenLDAP.
