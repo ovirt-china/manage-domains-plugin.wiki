@@ -14,3 +14,4 @@
 
 ##Java Servlet
 * [Servlet Article on Wikipedia](http://en.wikipedia.org/wiki/Java_Servlet)
+* [Oracle tutorial about servlet setup](http://docs.oracle.com/cd/E13222_01/wls/docs92/webapp/configureservlet.html)
