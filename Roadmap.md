@@ -1,4 +1,6 @@
 #Pre-Functional Release ![Progress Bar](http://progressed.io/bar/20)
+The Pre-Functional Release is only to setup the components and to understand how they work together before beginning to implement some features.
+
 ##UI Plugin
 * [x] Create the shell of the plugin [_[2de53cc214]_](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/commit/2de53cc21409399278f7b240676792dfb68ae726)
 * [x] Place the plugin in WebAdmin [_[0404eac5fb]_](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/commit/0404eac5fb89f69402b64f72aff011d96ef77748)
