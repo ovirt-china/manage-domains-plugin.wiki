@@ -1,5 +1,10 @@
 #Roadmap
 ##Next Steps
+3. Create a simple servlet
+4. Connect the plugin with the servlet
+5. Display the list of the domains in the plugin
+
+##Done
 1. Create the shell of the plugin
 2. List all the features of the plugin.
 
