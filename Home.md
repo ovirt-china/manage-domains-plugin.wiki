@@ -4,8 +4,13 @@
 2. List all the features of the plugin.
 
 #Ressources
-* [engine-manage-domains --help](https://github.com/eayun/UIPlugin-Domain-Name-Management/wiki/engine-manage-domains)
+##Engine Manage Domains
 * [Short Documentation about the tool](http://www.ovirt.org/OVirt_engine_tools#engine-manage-domains)
+* [engine-manage-domains --help](https://github.com/eayun/UIPlugin-Domain-Name-Management/wiki/engine-manage-domains)
+
+##UIPlugins in oVirt
 * [Documentaiton about UI Plugin](http://www.ovirt.org/Features/UIPlugins)
 * [Tutorial for UI Plugin](http://www.ovirt.org/Tutorial/UIPlugins/CrashCourse)
+
+##Java Servlet
 * [Servlet Article on Wikipedia](http://en.wikipedia.org/wiki/Java_Servlet)
