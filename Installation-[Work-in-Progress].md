@@ -58,3 +58,22 @@ You have new mail in /var/spool/mail/root
 /home/ply/ovirt-engine/backend/manager/modules/scheduler/target/classes
 /opt/rh/ruby193/root/usr/share/puppet/ext/regexp_nodes/classes
 ```
+
+# Where is the web.xml file ?
+```sh
+[root@ply classes]# find / -type f -name 'web.xml'
+/var/lib/tomcat6/webapps/candlepin/WEB-INF/web.xml
+/etc/tomcat6/web.xml
+/usr/share/ovirt-engine/engine.ear/restapi.war/WEB-INF/web.xml
+/usr/share/ovirt-engine/engine.ear/root.war/WEB-INF/web.xml
+/usr/share/ovirt-engine/engine.ear/webadmin.war/WEB-INF/web.xml
+/usr/share/ovirt-engine/engine.ear/userportal.war/WEB-INF/web.xml
+/home/ply/nexus-2.8.1-01/nexus/WEB-INF/web.xml
+/home/ply/ovirt-engine/frontend/webadmin/modules/webadmin/src/main/webapp/WEB-INF/web.xml
+/home/ply/ovirt-engine/frontend/webadmin/modules/userportal-gwtp/src/main/webapp/WEB-INF/web.xml
+/home/ply/ovirt-engine/backend/manager/modules/restapi/webapp/src/main/webapp/WEB-INF/web.xml
+/home/ply/ovirt-engine/backend/manager/modules/root/src/main/webapp/WEB-INF/web.xml
+/home/ply/ovirt-engine/backend/manager/modules/welcome/src/main/webapp/WEB-INF/web.xml
+/home/ply/ovirt-engine/backend/manager/modules/services/src/main/webapp/WEB-INF/web.xml
+/home/ply/ovirt-engine/backend/manager/modules/docs/src/main/webapp/WEB-INF/web.xml
+```
