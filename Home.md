@@ -7,6 +7,3 @@ This plugin is developped to be integrated in EayunOS v4.1 as a customer request
 See the progression on the [Roadmap](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Roadmap).
 
 Check the [Ressources](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Ressources) we used.
-
-
-[![Logo Eayun](http://i.imgur.com/mozvl2N.png)](http://eayun.cn)
