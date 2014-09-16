@@ -1,5 +1,5 @@
-#Looking for where to put the servlet.class file
-##Looking for thr WEB-INF folder
+#Where to put servlet's files ?
+##Looking for the `WEB-INF` folder
 
 ```sh
 [root@ply ovirt-engine]# find / -type d -name 'WEB-INF'
@@ -19,7 +19,7 @@
 You have new mail in /var/spool/mail/root
 ```
 
-##Looking for thr classes folder
+##Looking for the `classes` folder
 ```sh
 [root@ply ovirt-engine]# find / -type d -name 'classes'
 /var/lib/tomcat6/webapps/candlepin/WEB-INF/classes
