@@ -1,5 +1,7 @@
 #Looking for where to put the servlet.class file
 ##Looking for thr WEB-INF folder
+
+```sh
 [root@ply ovirt-engine]# find / -type d -name 'WEB-INF'
 /var/lib/tomcat6/webapps/candlepin/WEB-INF
 /usr/share/ovirt-engine/engine.ear/restapi.war/WEB-INF
@@ -15,8 +17,10 @@
 /home/ply/ovirt-engine/backend/manager/modules/services/src/main/webapp/WEB-INF
 /home/ply/ovirt-engine/backend/manager/modules/docs/src/main/webapp/WEB-INF
 You have new mail in /var/spool/mail/root
+```
 
 ##Looking for thr classes folder
+```sh
 [root@ply ovirt-engine]# find / -type d -name 'classes'
 /var/lib/tomcat6/webapps/candlepin/WEB-INF/classes
 /usr/share/foreman-installer/modules/mysql/spec/classes
@@ -53,3 +57,4 @@ You have new mail in /var/spool/mail/root
 /home/ply/ovirt-engine/backend/manager/modules/utils/target/classes
 /home/ply/ovirt-engine/backend/manager/modules/scheduler/target/classes
 /opt/rh/ruby193/root/usr/share/puppet/ext/regexp_nodes/classes
+```
