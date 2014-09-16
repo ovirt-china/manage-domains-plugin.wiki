@@ -14,3 +14,4 @@ _Here we are collecting all the external sources that helped us to develop the p
 
 ## Jboss deployment
 * [How to deploy a servlet on Jboss 7.0.x](https://docs.jboss.org/jbossweb/7.0.x/deployer-howto.html)
+* [Quickstarts for Jboss EAP ≥ v6.1](https://github.com/jboss-developer/jboss-eap-quickstarts/blob/6.4.x-develop/README.md#build-and-deploy-the-quickstarts)
