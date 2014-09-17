@@ -7,11 +7,11 @@
 #Deploying the UIPlugin
 1. Copy all what is inside the `/UIPlugin` directory in the repo to the `/usr/share/ovirt-engine/ui-plugins` directory of your machine.
 
-###Ressources
+###Resources
 * [Documentation about the UIPlugins](http://www.ovirt.org/Features/UIPlugins)
 
 #Deploying the servlet
 As oVirt is working on Jboss, the servlet should be created to fullfill the need of a Jboss servlet.
 
-###Ressources
+###Resources
 * [How to deploy a servlet on Jboss 7.0.x](https://docs.jboss.org/jbossweb/7.0.x/deployer-howto.html)
