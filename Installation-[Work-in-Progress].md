@@ -13,5 +13,7 @@
 #Deploying the servlet
 As oVirt is working on Jboss, the servlet should be created to fullfill the need of a Jboss servlet.
 
+It seems, we have to create a .war file and upload it in the following directory: `/usr/share/ovirt-engine-jboss-as/standalone/deployments`.
+
 ###Resources
 * [How to deploy a servlet on Jboss 7.0.x](https://docs.jboss.org/jbossweb/7.0.x/deployer-howto.html)
