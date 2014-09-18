@@ -17,8 +17,8 @@ _Here we are collecting all the external sources that helped us to develop the p
 * [Quickstarts for Jboss EAP ≥ v6.1](https://github.com/jboss-developer/jboss-eap-quickstarts/blob/6.4.x-develop/README.md#build-and-deploy-the-quickstarts)
 
 ## Create a project with Eclipse
-*[Maven Tutorial #1: Create the project](http://www.youtube.com/watch?v=n2SJ6pZSD-k)
-*[Maven Tutorial #2: Deploy the project](http://www.youtube.com/watch?v=7kq2AAqkQ3U)
+* [Maven Tutorial #1: Create the project](http://www.youtube.com/watch?v=n2SJ6pZSD-k)
+* [Maven Tutorial #2: Deploy the project](http://www.youtube.com/watch?v=7kq2AAqkQ3U)
 
 # Ovirt Engine
 * [Official Website](http://www.ovirt.org/Home)
