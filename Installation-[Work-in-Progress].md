@@ -23,5 +23,7 @@ grep -rnw / -e "deployment-timeout"
 /usr/share/ovirt-engine-jboss-as/docs/schema/jboss-as-deployment-scanner_1_1.xsd:106:        <xs:attribute name="deployment-timeout" type="xs:int" use="optional" default="600">
 ```
 
+New folder to look for: `/var/lib/ovirt-engine/jboss_runtime/deployments`
+
 ###Resources
 * [How to deploy a servlet on Jboss 7.0.x](https://docs.jboss.org/jbossweb/7.0.x/deployer-howto.html)
