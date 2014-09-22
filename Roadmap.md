@@ -1,4 +1,4 @@
-#Pre-Functional Release ![Progress Bar](http://progressed.io/bar/20)
+#Pre-Functional Release ![Progress Bar](http://progressed.io/bar/30)
 The Pre-Functional Release is only to setup the components and to understand how they work together before beginning to implement some features.
 
 ##UI Plugin
@@ -9,7 +9,7 @@ The Pre-Functional Release is only to setup the components and to understand how
 
 ##Servlet
 * [x] Create a simple servlet [_[699a3789d0]_](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/commit/699a3789d000d0138312db22cc2b6ec144aae31d)
-* [ ] Deploy the servlet on Jboss
+* [X] Deploy the servlet on Jboss [_[dabdd45d26]_](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/commit/dabdd45d264035a487f69b2498c0f5ed6255441c)
 * [ ] Send simple response to UI Plugin request
 
 ##Documentation
