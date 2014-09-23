@@ -8,4 +8,4 @@ See the progression on the [Roadmap](https://github.com/eayun/UIPlugin-Engine-Ma
 
 Check the [Resources](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Resources) we used.
 
-You can also visit the [official web page](http://ovirt-china.org/mediawiki/index.php/Domain_Management_through_webadmin) on oVirt中国 （China）.
+You can also visit the [official web page](http://ovirt-china.org/mediawiki/index.php/Domain_Management_through_webadmin) on oVirt中国 (oVirt China).
