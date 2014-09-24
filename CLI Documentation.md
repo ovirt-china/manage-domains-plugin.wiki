@@ -71,3 +71,11 @@ Users from this domain can be granted permissions by editing the domain using ac
 oVirt Engine restart is required in order for the changes to take place (service ovirt-engine restart).
 Manage Domains completed successfully
 ```
+
+###Listing domains
+```
+[root@localhost ~]# engine-manage-domains list
+Domain: zhaochao.eayunos.eayun.com
+	User name: eayunos@ZHAOCHAO.EAYUNOS.EAYUN.COM
+Manage Domains completed successfully
+```
