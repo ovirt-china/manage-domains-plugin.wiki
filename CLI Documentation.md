@@ -60,3 +60,14 @@ Using the `engine-manage-domains` tool it is possible to add/edit/delete/validat
 | rhds      | Red Hat Directory Server    |
 | itds      | IBM Tivoli Directory Server |
 | oldap     | OpenLDAP                    |
+
+# Utilisation
+## Adding a domain
+```
+[root@localhost ~]# engine-manage-domains add --domain=DOMAIN --provider=ipa  --user=USER
+Enter password:
+The domain DOMAIN has been added to the engine as an authentication source but no users from that domain have been granted permissions within the oVirt Manager.
+Users from this domain can be granted permissions by editing the domain using action edit and specifying --add-permissions or from the Web administration interface logging in as admin@internal user.
+oVirt Engine restart is required in order for the changes to take place (service ovirt-engine restart).
+Manage Domains completed successfully
+```
