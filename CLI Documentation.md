@@ -4,51 +4,59 @@ _We have taken the output of the command `engine-manage-domains --help` and made
 Using the `engine-manage-domains` tool it is possible to add/edit/delete/validate/list authentication domains to serve as resource for users authenticating to oVirt engine. 
 
 # USAGE
-`engine-manage-domains -action=ACTION [-domain=DOMAIN -provider=PROVIDER -user=USER -passwordFile=PASSWORD_FILE -interactive -configFile=PATH -addPermissions -forceDelete -ldapServers=LDAP_SERVERS] -report`
+`engine-manage-domains <action> [<args>]`
 
-# Where:
-* **ACTION** action to perform (add/edit/delete/validate/list). See details below.
-* **DOMAIN** _(mandatory for add, edit and delete)_ the domain you wish to perform the action on.
-* **PROVIDER** _(mandatory for add, optional for edit)_ the LDAP provider type of server used for the domain. Among the supported providers IPA, RHDS, ITDS, ActiveDirectory and OpenLDAP.
-* **USER** _(optional for edit, mandatory for add)_ the domain user.
-* **PASSWORD_FILE** _(optional for edit, mandatory for add)_ a file containing the password in the first line.
-* **interactive** alternative for using `-passwordFile` - read the password interactively.
-* **PATH** _(optional)_ use the given alternate configuration file.
-* **LDAP_SERVERS** _(optional)_ a comma delimited list of LDAP servers to be set to the domain.
+# Available actions:
 
-## Available actions:
-### Add
-`-action=add -domain=example.com -user=admin -provider=IPA -passwordFile=/tmp/.pwd`  
-Add a domain called `example.com`, using user `admin` with ldap server type `IPA` and read the password from `/tmp/.pwd`.
+| Actions   | Description                                    |
+| ----------|------------------------------------------------|
+| add       | add a domain using specified provider and user |
+| edit      | edit an existing domain                        |
+| delete    | delete an existing domain                      |
+| validate  | validate the current configuration             |
+| list      | list the current configuration                 |
 
-### Edit
-`-action=edit -domain=example.com -provider=ActiveDirectory -passwordFile=/tmp/.new_password`  
-Edit the domain `example.com`, using another password file and updated the provider type to Active Directory.
+## Add domain
+`engine-manage-domains add --domain=DOMAIN --provider=PROVIDER --user=USER  [--add-permissions] [--config-file=CFG_FILE] [--ldap-servers=SERVERS] [--resolve-kdc] [--password-file=PASS_FILE] [--change-password-msg]`
 
-### Delete
-`-action=delete -domain=example.com [-forceDelete]`  
-Delete the domain `example.com`.
+## Edit domain
+`engine-manage-domains edit --domain=DOMAIN [--provider=PROVIDER] [--user=USER]  [--add-permissions] [--config-file=CFG_FILE] [--ldap-servers=SERVERS] [--resolve-kdc]  [--password-file=PASS_FILE] [--change-password-msg]`
 
-### Force Delete
-`-forceDelete`  
-Optional parameter used in combination with `-action=delete` to skip confirmation of operation. Default behaviour is prompt for confirmation of delete.
+## Delete domain
+`engine-manage-domains delete --domain=DOMAIN [--force] [--config-file=CFG_FILE] [--password-file=PASS_FILE]`
 
-### Validate
-`-action=validate`  
-Validate the current configuration (go over all the domains, try to authenticate to each domain using the configured user/password.).
+## Validate configuration
+`engine-manage-domains validate [--report] [--config-file=CFG_FILE]`
 
-### Report
-`-report`  
-In combination with -action=validate will report all validation error, if occured. Default behaviour is to exit when a validation error occurs.
+## List configuration
+`engine-manage-domains list [--config-file=CFG_FILE]`
 
-### Add Permissions
-`-addPermissions`  
-In combination with `-action=add/edit` will add engine superuser permissions to the user. Default behaviour is not to add permissions.
+# Options
 
-### List
-`-action=list`  
-Lists the current configuration.
+| Options                     | Description                                    |
+| ----------------------------|------------------------------------------------|
+| `--add-permissions`         | Add engine superuser permissions to the user.  |
+| `--change-password-msg`     | Reads interactively a URL or a message to be returned to the user in case the password has expired. |
+| `--config-file=CFG_FILE`    | Use the given alternate configuration file.    |
+| `--domain=DOMAIN`           | The domain you wish to perform the action on.  |
+| `--force`                   | Skip confirmation of a delete operation.       |
+| `--help`                    | Show this help message and exit.               |
+| `--ldap-servers=SERVERS`    | A comma delimited list of LDAP servers to be set to the domain. |
+| `--log-file=LOG_FILE`       | Sets file to write logging into (if not set nothing is logged). |
+| `--log-level=LOG_LEVEL`     | Sets log level, one of DEBUG (default), INFO, WARN, ERROR (case insensitive). |
+| `--log4j-config=XML_FILE`   | Sets log4j.xml file which logging configuration is loaded from. |
+| `--provider=PROVIDER`       | The LDAP provider type¹ of server used for the domain.|
+| `--report`                  | Report all validation error, if occured (default behaviour is to exit when a validation error occurs). |
+| `--resolve-kdc`             | Resolve KDC servers using DNS (don't assume they are the same as LDAP servers). |
+| `--user=USER`               | The domain user. |
+| `--password-file=PASS_FILE` | A  file containing the password (if it's not set, the password will be read interactively). |
 
-### Help
-`-h`  
-Show this help.
+¹ The LDAP provider type of server used for the domain, can be one of (case insensitive):
+
+| Type      | Descripion                  |
+|-----------|-----------------------------|
+| ad        | Microsoft Active Directory  |
+| ipa       | freeIPA                     |
+| rhds      | Red Hat Directory Server    |
+| itds      | IBM Tivoli Directory Server |
+| oldap     | OpenLDAP                    |
