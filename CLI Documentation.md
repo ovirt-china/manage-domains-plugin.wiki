@@ -75,7 +75,7 @@ Manage Domains completed successfully
 ###Listing domains
 ```
 [root@localhost ~]# engine-manage-domains list
-Domain: zhaochao.eayunos.eayun.com
-	User name: eayunos@ZHAOCHAO.EAYUNOS.EAYUN.COM
+Domain: DOMAIN
+	User name: USER@DOMAIN
 Manage Domains completed successfully
 ```
