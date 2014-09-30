@@ -8,6 +8,12 @@ _Here we are collecting all the external sources that helped us to develop the p
 * [Documentaiton about UI Plugin](http://www.ovirt.org/Features/UIPlugins)
 * [Tutorial for UI Plugin](http://www.ovirt.org/Tutorial/UIPlugins/CrashCourse)
 
+## AngularJS
+* [Presentation "Writing UI plugin with AngularJS"](http://www.ovirt.org/images/f/f3/Writing-ui-plugin-with-angularjs.pdf)
+* [Repository AngularJS Demo Plugin](https://github.com/oVirt/samples-uiplugins/tree/master/angular-demo-plugin)
+* [Developer Guide](https://angularjs.org//guide)
+* [API Reference](https://docs.angularjs.org/api)
+
 # Servlet
 * [Servlet Article on Wikipedia](http://en.wikipedia.org/wiki/Java_Servlet)
 * [Oracle tutorial about servlet setup](http://docs.oracle.com/cd/E13222_01/wls/docs92/webapp/configureservlet.html)
