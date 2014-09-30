@@ -1,3 +1,18 @@
+#UIPlugin Alpha ![Progress Bar](http://progressed.io/bar/40)
+The goal of this version is to release a first version of the UI as an empty shell ready to integrate the futures functions needed to communicate with the servlet.
+
+## HTML Design
+* [X] Design the **Main Tab**
+* [X] Design the **Add Dialog**
+* [ ] Design the **Edit Dialog**
+* [ ] Design the **Remove Dialog**
+
+## UIPlugin API
+* [X] Open the dialogs from the **Main Tab**
+* [ ] Make the items of the table in the **Main Tab** selectable
+* [ ] Pass the selected item to the dialogs
+* [ ] Create a JSON object with the form in the dialog
+
 #Pre-Functional Release ![Progress Bar](http://progressed.io/bar/30)
 The Pre-Functional Release is only to setup the components and to understand how they work together before beginning to implement some features.
 
