@@ -1,4 +1,4 @@
-#UIPlugin Alpha ![Progress Bar](http://progressed.io/bar/40)
+#UIPlugin Alpha ![Progress Bar](http://progressed.io/bar/45)
 The goal of this version is to release a first version of the UI as an empty shell ready to integrate the futures functions needed to communicate with the servlet.
 
 ## HTML Design
@@ -9,7 +9,9 @@ The goal of this version is to release a first version of the UI as an empty she
 
 ## UIPlugin API
 * [X] Open the dialogs from the **Main Tab**
-* [ ] Make the items of the table in the **Main Tab** selectable
+* [X] ~~Make the items of the table in the **Main Tab** selectable~~
+ * We chose to add some action buttons in each row as describe in the [AngularJS Data Table Pattern](https://www.patternfly.org/wikis/patterns/data-table/#inlineactions)
+* [X] Add inline actions buttons to handle Edit and Remove
 * [ ] Pass the selected item to the dialogs
 * [ ] Create a JSON object with the form in the dialog
 
