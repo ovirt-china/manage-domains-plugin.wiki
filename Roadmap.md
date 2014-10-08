@@ -12,7 +12,7 @@ The goal of this version is to release a first version of the UI as an empty she
 * [X] ~~Make the items of the table in the **Main Tab** selectable~~
  * We chose to add some action buttons in each row as describe in the [AngularJS Data Table Pattern](https://www.patternfly.org/wikis/patterns/data-table/#inlineactions)
 * [X] Add inline actions buttons to handle Edit and Remove
-* [ ] Pass the selected item to the dialogs
+* [ ] Pass the selected item to the dialogs (Web Messaging HTML5)
 * [ ] Create a JSON object with the form in the dialog
 
 #~~Pre-Functional Release~~ ![Progress Bar](http://progressed.io/bar/30)
