@@ -14,6 +14,10 @@ _Here we are collecting all the external sources that helped us to develop the p
 * [Developer Guide](https://angularjs.org//guide)
 * [API Reference](https://docs.angularjs.org/api)
 
+## Web Messaging HTML 5
+* [Web Messaging Article on Wikipedia](http://en.wikipedia.org/wiki/Web_Messaging)
+* [Tutorial on Treehouse Blog](http://blog.teamtreehouse.com/cross-domain-messaging-with-postmessage)
+
 # Servlet
 * [Servlet Article on Wikipedia](http://en.wikipedia.org/wiki/Java_Servlet)
 * [Oracle tutorial about servlet setup](http://docs.oracle.com/cd/E13222_01/wls/docs92/webapp/configureservlet.html)
