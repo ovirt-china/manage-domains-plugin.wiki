@@ -4,7 +4,7 @@ The goal of this version is to release a first version of the UI as an empty she
 ## HTML Design
 * [X] Design the **Main Tab**
 * [X] Design the **Add Dialog**
-* [ ] Design the **Edit Dialog**
+* [X] Design the **Edit Dialog**
 * [X] Design the **Remove Dialog**
 
 ## UIPlugin API
