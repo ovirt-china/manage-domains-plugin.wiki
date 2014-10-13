@@ -1,4 +1,4 @@
-#UIPlugin Alpha ![Progress Bar](http://progressed.io/bar/70)
+#UIPlugin Alpha ![Progress Bar](http://progressed.io/bar/90)
 The goal of this version is to release a first version of the UI as an empty shell ready to integrate the futures functions needed to communicate with the servlet.
 
 ## HTML Design
