@@ -30,6 +30,10 @@ _Here we are collecting all the external sources that helped us to develop the p
 * [Maven Tutorial #1: Create the project](http://www.youtube.com/watch?v=n2SJ6pZSD-k)
 * [Maven Tutorial #2: Deploy the project](http://www.youtube.com/watch?v=7kq2AAqkQ3U)
 
+## RESTEasy
+* [Tutorial on MasterTheBoss](http://www.mastertheboss.com/jboss-frameworks/resteasy/resteasy-tutorial?showall=&limitstart=)
+* [Tutorial on Java Code Geeks](http://examples.javacodegeeks.com/enterprise-java/rest/resteasy/resteasy-hello-world-example/)
+
 # Ovirt Engine
 * [Official Website](http://www.ovirt.org/Home)
 * [Getting Started with oVirt 3.3](http://www.amazon.com/Getting-Started-Community-Experience-Distilled/dp/1783280077/ref=sr_1_1?ie=UTF8&qid=1410948984&sr=8-1&keywords=Getting+Started+with+oVirt+3.3)
