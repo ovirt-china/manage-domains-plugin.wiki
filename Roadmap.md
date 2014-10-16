@@ -1,8 +1,8 @@
 #Servlet Alpha ![Progress Bar](http://progressed.io/bar/0)
 The goal of this version is to release a first version of the servlet who is able to execute some command using the CLI of the Engine-Domain throught an API.
 
-*[ ] Design of the API
-*[ ] Interaction with the CLI of the Engine-Domain
+* [ ] Design of the API
+* [ ] Interaction with the CLI of the Engine-Domain
 
 #UIPlugin Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first version of the UI as an empty shell ready to integrate the futures functions needed to communicate with the servlet.
