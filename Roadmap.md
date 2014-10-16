@@ -1,6 +1,7 @@
-#UIPlugin Alpha ![Progress Bar](http://progressed.io/bar/90)
+#UIPlugin Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first version of the UI as an empty shell ready to integrate the futures functions needed to communicate with the servlet.
 
+[Release of the v0.1](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/releases/tag/v0.1)
 ## HTML Design
 * [X] Design the **Main Tab**
 * [X] Design the **Add Dialog**
@@ -13,7 +14,7 @@ The goal of this version is to release a first version of the UI as an empty she
  * We chose to add some action buttons in each row as describe in the [AngularJS Data Table Pattern](https://www.patternfly.org/wikis/patterns/data-table/#inlineactions)
 * [X] Add inline actions buttons to handle Edit and Remove
 * [X] Pass the selected item to the dialogs (Using Local Storage)
-* [ ] Create a JSON object with the form in the dialog
+* [X] Create a JSON object with the form in the dialog
 
 #~~Pre-Functional Release~~ ![Progress Bar](http://progressed.io/bar/30)
 **:loudspeaker: This version has been abandoned because the project is only focusing on the UI part at the moment. The development of the servlet will come later.**
