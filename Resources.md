@@ -33,6 +33,7 @@ _Here we are collecting all the external sources that helped us to develop the p
 ## RESTEasy
 * [Tutorial on MasterTheBoss](http://www.mastertheboss.com/jboss-frameworks/resteasy/resteasy-tutorial?showall=&limitstart=)
 * [Tutorial on Java Code Geeks](http://examples.javacodegeeks.com/enterprise-java/rest/resteasy/resteasy-hello-world-example/)
+* [StackOverflow Problem deploying](http://stackoverflow.com/questions/9378106/jboss-7-1-0-error-unable-to-find-a-public-constructor-for-class-org-jboss-rest)
 
 # Ovirt Engine
 * [Official Website](http://www.ovirt.org/Home)
