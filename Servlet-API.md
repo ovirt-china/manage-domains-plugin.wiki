@@ -11,9 +11,24 @@ We are defining here the complete set of the actions allowed by the API of the e
 | `/domains/{domain-name}/edit`     | edit the domain `{domain-name}`    |
 
 ## List
-`GET /domains/list` return all the domains in a JSON format.
+
+`GET /domains/list` return a list of JSON object containing the basic information about the domains. The information are coming from the commands: `list` and `validate` (cf. [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation#available-actions)).
+
+### Description
+
+| Field        | Description                                         |
+| -------------|-----------------------------------------------------|
+| `domain`     | Name of the domain (from `list`)                    |
+| `username`   | User assigned to the domain (from `list`)           |
+| `status`     | status of the domain (from `validate`)              |
+
+### Example
 
 ```
+----Request----
+GET /domains/list
+
+----Answer----
 200 OK
 {
    "domain": domain1,
@@ -25,5 +40,4 @@ We are defining here the complete set of the actions allowed by the API of the e
    "username": usename@domain2,
    "status": true
 }
-...
 ```
