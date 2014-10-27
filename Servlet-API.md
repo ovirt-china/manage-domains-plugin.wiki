@@ -16,13 +16,13 @@ We are defining here the complete set of the actions allowed by the API of the e
 ```
 200 OK
 {
-   "domain": domain1
-   "username": usename@domain1
+   "domain": domain1,
+   "username": usename@domain1,
    "status": true
-}
+},
 {
-   "domain": domain2
-   "username": usename@domain2
+   "domain": domain2,
+   "username": usename@domain2,
    "status": true
 }
 ...
