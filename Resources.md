@@ -36,6 +36,9 @@ _Here we are collecting all the external sources that helped us to develop the p
 * [Tutorial on Java Code Geeks](http://examples.javacodegeeks.com/enterprise-java/rest/resteasy/resteasy-hello-world-example/)
 * [StackOverflow Problem deploying](http://stackoverflow.com/questions/9378106/jboss-7-1-0-error-unable-to-find-a-public-constructor-for-class-org-jboss-rest)
 
+## API Design
+* [List of HTTP Status Codes](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+
 # Ovirt Engine
 * [Official Website](http://www.ovirt.org/Home)
 * [Getting Started with oVirt 3.3](http://www.amazon.com/Getting-Started-Community-Experience-Distilled/dp/1783280077/ref=sr_1_1?ie=UTF8&qid=1410948984&sr=8-1&keywords=Getting+Started+with+oVirt+3.3)
