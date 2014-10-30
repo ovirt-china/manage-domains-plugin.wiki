@@ -7,6 +7,7 @@ _Here we are collecting all the external sources that helped us to develop the p
 # UIPlugins in oVirt
 * [Documentaiton about UI Plugin](http://www.ovirt.org/Features/UIPlugins)
 * [Tutorial for UI Plugin](http://www.ovirt.org/Tutorial/UIPlugins/CrashCourse)
+* [Samples UIPlugins](https://github.com/oVirt/samples-uiplugins)
 
 ## AngularJS
 * [Presentation "Writing UI plugin with AngularJS"](http://www.ovirt.org/images/f/f3/Writing-ui-plugin-with-angularjs.pdf)
