@@ -79,3 +79,11 @@ Domain: DOMAIN
 	User name: USER@DOMAIN
 Manage Domains completed successfully
 ```
+
+###Deleting domain
+```
+[root@localhost ~]# engine-manage-domains delete --domain=DOMAIN
+Are you sure you like to delete domain DOMAIN (yes/no): yes
+Successfully deleted domain DOMAIN. Please remove all users and groups of this domain using the Administration portal or the API. oVirt Engine restart is required in order for the changes to take place (service ovirt-engine restart).
+Manage Domains completed successfully
+```
