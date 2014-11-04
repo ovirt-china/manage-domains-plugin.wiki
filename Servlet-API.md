@@ -14,7 +14,14 @@ We are defining here the complete set of the actions allowed by the API of the e
 
 `GET /domains/list` return a list of JSON object containing the basic information about the domains. The information are coming from the commands: `list` and `validate` (cf. [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation#available-actions)).
 
-### Description
+### Response
+| HTTP Status Code             | Meaning                                             |
+| -----------------------------|-----------------------------------------------------|
+| `200 OK`                     | Everything went well and a JSON collection is describing the domain <br> (cf. [Description of a Successful Response](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#description-of-a-successful-response)) |
+| `204 No Content`             | Everything went well but there is no domain to return.            |
+| `500 Internal Server Error`  | An error occurs and the command was not able to complete properly.|
+
+### Description of a Successful Response
 
 | Field        | Description                                         |
 | -------------|-----------------------------------------------------|
