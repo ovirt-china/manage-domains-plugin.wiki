@@ -48,3 +48,14 @@ GET /domains/list
    "status": true
 }
 ```
+
+## Delete
+
+`DELETE /domains/{domain}/delete` delete the domain called `{domain}`. This function uses the commands `delete` from the CLI (cf. [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation#available-actions)).
+
+### Response
+| HTTP Status Code             | Meaning                                                           |
+| -----------------------------|-------------------------------------------------------------------|
+| `204 No Content`             | Everything went well and the domain has been delete successfully. |
+| `404 Not Found`              | The domain `{domain}` doesn't exist in the current configuration. |
+| `500 Internal Server Error`  | An error occurs and the command was not able to complete properly.|
