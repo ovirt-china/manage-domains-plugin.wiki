@@ -59,3 +59,31 @@ GET /domains/list
 | `204 No Content`             | Everything went well and the domain has been delete successfully. |
 | `404 Not Found`              | The domain `{domain}` doesn't exist in the current configuration. |
 | `500 Internal Server Error`  | An error occurs and the command was not able to complete properly.|
+
+## Add
+
+`PUT /domains/add` add a new domain according to the information given in the JSON object coming with the request. This function uses the commands `add` from the CLI (cf. [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation#available-actions)).
+
+### Creating a Request
+This is the minimal configuration you can use to send a request to the API.
+```
+PUT /domains/add
+{
+  "domain": "DOMAIN",
+  "provider": "PROVIDER",
+  "user": "USER",
+  "addPermissions": false,
+  "configFile": "",
+  "ldapServers": "",
+  "resolveKdc": false,
+  "passwordFile": "PASSWORD_FILE"
+}
+```
+To be completed...
+
+### Response
+| HTTP Status Code             | Meaning                                                           |
+| -----------------------------|-------------------------------------------------------------------|
+| `204 No Content`             | Everything went well and the domain has been delete successfully. |
+| `404 Not Found`              | The domain `{domain}` doesn't exist in the current configuration. |
+| `500 Internal Server Error`  | An error occurs and the command was not able to complete properly.|
