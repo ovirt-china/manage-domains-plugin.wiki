@@ -50,6 +50,70 @@ GET /domains/list
 }
 ```
 
+## Add
+
+| HTTP Methods | URI                           | Output                                              |
+| -------------|-------------------------------|-----------------------------------------------------|
+| `PUT`        | `/domains/{domain-name}`   | create `{domain-name}` and return a 201 HTTP status code if it is successful. |
+
+This function uses the command `add` (cf. [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation#add-domain)).
+
+### Creating a Request
+
+To give all the needed information, `PUT /domains/{domain-name}` must be send with a JSON object containing all the following fields:
+
+| Field            | Type          | Default State |  Description                                       |
+| -----------------|---------------|---------------|----------------------------------------------------|
+| `domain`         | URL/IP        | Required      | The domain to add.                                 |
+| `provider`       | Abbr.¹        | Required      | The LDAP provider type¹ of server used for the domain. |
+| `user`           | String        | Required      | The domain user.                                   |
+| `addPermissions` | boolean       | `false`       | Add engine superuser permissions to the user.      |
+| `configFile`     | Absolute Path | `""`          | Use the given alternate configuration file.        |
+| `ldapServers`    | String        | `""`          | A comma delimited list of LDAP servers to be set to the domain. |
+| `resolveKdc`     | boolean       | `false`       | Resolve KDC servers using DNS (don't assume they are the same as LDAP servers). |
+| `passwordFile`   | Absolute Path | Required²     | A file containing the password.|
+¹ The LDAP provider type of server used for the domain, can be one of (case insensitive):
+
+| Type      | Descripion                  |
+|-----------|-----------------------------|
+| ad        | Microsoft Active Directory  |
+| ipa       | freeIPA                     |
+| rhds      | Red Hat Directory Server    |
+| itds      | IBM Tivoli Directory Server |
+| oldap     | OpenLDAP                    |
+
+² Because it is the only solution in the current version. (cf. [issue #4](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/issues/4))
+
+### Response
+
+| HTTP Status Code             | Meaning                                                            |
+| -----------------------------|--------------------------------------------------------------------|
+| `201 Created`                | Everything went well and the domain has been added successfully. |
+| `400 Bad Request`            | The request was rejected because some informations were missing or not accepted.  |
+| `500 Internal Server Error`  | An error occurs and the command was not able to complete properly. |
+
+
+### Example
+
+```
+----Request----
+PUT /domains/domain1
+{
+   "domain": "domain1",
+   "provider": "ipa",
+   "user": "usename@domain1",
+   "addPermissions": false,
+   "configFile": "",
+   "ldapServers": "",
+   "resolveKdc": false,
+   "passwordFile": "/usr/share/password.txt"
+}
+
+----Answer----
+201 Created
+The domain domain1 has been added successfully.
+```
+
 ## Delete
 
 | HTTP Methods | URI                           | Output                                              |
@@ -74,30 +138,3 @@ DELETE /domains/domain1
 ----Answer----
 204 No Content
 ```
-## Add
-
-`PUT /domains/add` add a new domain according to the information given in the JSON object coming with the request. This function uses the commands `add` from the CLI (cf. [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation#available-actions)).
-
-### Creating a Request
-This is the minimal configuration you can use to send a request to the API.
-```
-PUT /domains/add
-{
-  "domain": "DOMAIN",
-  "provider": "PROVIDER",
-  "user": "USER",
-  "addPermissions": false,
-  "configFile": "",
-  "ldapServers": "",
-  "resolveKdc": false,
-  "passwordFile": "PASSWORD_FILE"
-}
-```
-To be completed...
-
-### Response
-| HTTP Status Code             | Meaning                                                           |
-| -----------------------------|-------------------------------------------------------------------|
-| `204 No Content`             | Everything went well and the domain has been delete successfully. |
-| `404 Not Found`              | The domain `{domain}` doesn't exist in the current configuration. |
-| `500 Internal Server Error`  | An error occurs and the command was not able to complete properly.|
