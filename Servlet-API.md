@@ -138,3 +138,67 @@ DELETE /domains/domain1
 ----Answer----
 204 No Content
 ```
+
+## Edit
+
+| HTTP Methods | URI                           | Output                                              |
+| -------------|-------------------------------|-----------------------------------------------------|
+| `PUT`        | `/domains/{domain-name}/edit`   | edit `{domain-name}` and return a 201 HTTP status code if it is successful. |
+
+This function uses the command `edit` (cf. [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation#edit-domain)).
+
+### Creating a Request
+
+To give all the needed information, `PUT /domains/{domain-name}/edit` must be send with a JSON object containing all the following fields. The function is only going to edit the field which had been modify from their default state.
+
+| Field            | Type          | Default State |  Description                                       |
+| -----------------|---------------|---------------|----------------------------------------------------|
+| `domain`         | URL/IP        | Required      | The domain to add.                                 |
+| `provider`       | Abbr.¹        | `""`          | The LDAP provider type¹ of server used for the domain. |
+| `user`           | String        | `""`          | The domain user.                                   |
+| `addPermissions` | boolean       | `false`       | Add engine superuser permissions to the user.      |
+| `configFile`     | Absolute Path | `""`          | Use the given alternate configuration file.        |
+| `ldapServers`    | String        | `""`          | A comma delimited list of LDAP servers to be set to the domain. |
+| `resolveKdc`     | boolean       | `false`       | Resolve KDC servers using DNS (don't assume they are the same as LDAP servers). |
+| `passwordFile`   | Absolute Path | Required²     | A file containing the password.|
+¹ The LDAP provider type of server used for the domain, can be one of (case insensitive):
+
+| Type      | Descripion                  |
+|-----------|-----------------------------|
+| ad        | Microsoft Active Directory  |
+| ipa       | freeIPA                     |
+| rhds      | Red Hat Directory Server    |
+| itds      | IBM Tivoli Directory Server |
+| oldap     | OpenLDAP                    |
+
+² Because it is the only solution in the current version. (cf. [issue #4](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/issues/4))
+
+### Response
+
+| HTTP Status Code             | Meaning                                                            |
+| -----------------------------|--------------------------------------------------------------------|
+| `201 Created`                | Everything went well and the domain has been edited successfully. |
+| `400 Bad Request`            | The request was rejected because some informations were missing or not accepted.  |
+| `500 Internal Server Error`  | An error occurs and the command was not able to complete properly. |
+
+
+### Example
+
+```
+----Request----
+PUT /domains/domain1/edit
+{
+   "domain": "domain1",
+   "provider": "",
+   "user": "",
+   "addPermissions": false,
+   "configFile": "",
+   "ldapServers": "",
+   "resolveKdc": true,
+   "passwordFile": "/usr/share/password.txt"
+}
+
+----Answer----
+201 Created
+The domain domain1 has been edited successfully.
+```
