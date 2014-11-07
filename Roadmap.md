@@ -1,3 +1,11 @@
+#Plugin Alpha ![Progress Bar](http://progressed.io/bar/0)
+The goal of this version is to release a first working version of the plugin. Therefore, we will focus on the communication between the UIPlugin and the Servlet.
+
+* [ ] List all the domains in the UIPlugin
+* [ ] Create a new domain from the UIPlugin
+* [ ] Remove a domain from the UIPlugin
+* [ ] Edit a domain from the UIPlugin
+
 #Servlet Pre-Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first version of the servlet who is able to execute some command using the CLI of the Engine-Domain throught an API.
 
