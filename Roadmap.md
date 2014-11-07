@@ -1,7 +1,12 @@
 #Plugin Alpha ![Progress Bar](http://progressed.io/bar/0)
 The goal of this version is to release a first working version of the plugin. Therefore, we will focus on the communication between the UIPlugin and the Servlet.
 
-* [ ] List all the domains in the UIPlugin
+##List the domains
+* [ ] Create a button to refresh the list od domains
+* [ ] Animate the button to tell the user the request is processing [Tutorial](http://www.elijahmanor.com/animating-a-twitter-bootstrap-icon-with-css3/)
+* [ ] Handle the errors and displayed it to the user.
+
+##Action on the domains
 * [ ] Create a new domain from the UIPlugin
 * [ ] Remove a domain from the UIPlugin
 * [ ] Edit a domain from the UIPlugin
