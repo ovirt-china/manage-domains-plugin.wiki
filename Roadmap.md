@@ -1,7 +1,7 @@
 #Servlet Pre-Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first version of the servlet who is able to execute some command using the CLI of the Engine-Domain throught an API.
 
-[Release of the v0.2](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/releases/tag/v0.2)
+:pushpin: [Release of the v0.2](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/releases/tag/v0.2)
 
 * [X] Design of the API
 * [X] Interaction with the CLI of the Engine-Domain
@@ -9,7 +9,7 @@ The goal of this version is to release a first version of the servlet who is abl
 #UIPlugin Pre-Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first version of the UI as an empty shell ready to integrate the futures functions needed to communicate with the servlet.
 
-[Release of the v0.1](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/releases/tag/v0.1)
+:pushpin: [Release of the v0.1](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/releases/tag/v0.1)
 ## HTML Design
 * [X] Design the **Main Tab**
 * [X] Design the **Add Dialog**
