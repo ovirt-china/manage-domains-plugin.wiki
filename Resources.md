@@ -15,6 +15,9 @@ _Here we are collecting all the external sources that helped us to develop the p
 * [Developer Guide](https://angularjs.org//guide)
 * [API Reference](https://docs.angularjs.org/api)
 
+### AngularJS & HTTP Requests
+* [Tutorial on Jenkov.com](http://tutorials.jenkov.com/angularjs/ajax.html)
+
 ## Web Messaging HTML 5
 * [Web Messaging Article on Wikipedia](http://en.wikipedia.org/wiki/Web_Messaging)
 * [Tutorial on Treehouse Blog](http://blog.teamtreehouse.com/cross-domain-messaging-with-postmessage)
