@@ -1,6 +1,11 @@
 # Introduction
 We are defining here the complete set of the actions allowed by the API of the engineManageDomains Servlet. This API is based on the [engine-manage-domains CLI](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation).
 
+**:fast_forward: Fast Access**
+
+| [List](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#list) | [Add](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#add) | [Delete](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#delete) | [Edit](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#edit) |
+| -----|-----|--------|------|
+
 # Available actions:
 
 | HTTP Methods | URI                           | Description                                         |
