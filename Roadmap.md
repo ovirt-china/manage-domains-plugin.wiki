@@ -1,6 +1,8 @@
 #Plugin Pre-Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first working version of the plugin. Therefore, we will focus on the communication between the UIPlugin and the Servlet.
 
+:pushpin: [Release of the v0.3](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/releases/tag/v0.3)
+
 ##List the domains
 * [X] Create a button to refresh the list of domains
 * [X] Animate the button to tell the user the request is processing [Tutorial](http://www.elijahmanor.com/animating-a-twitter-bootstrap-icon-with-css3/)
