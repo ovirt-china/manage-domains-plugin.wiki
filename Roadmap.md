@@ -1,15 +1,15 @@
-#Plugin Alpha ![Progress Bar](http://progressed.io/bar/15)
+#Full Plugin Pre-Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first working version of the plugin. Therefore, we will focus on the communication between the UIPlugin and the Servlet.
 
 ##List the domains
 * [X] Create a button to refresh the list of domains
 * [X] Animate the button to tell the user the request is processing [Tutorial](http://www.elijahmanor.com/animating-a-twitter-bootstrap-icon-with-css3/)
-* [ ] Handle the errors and displayed it to the user.
+* [X] Handle the errors and displayed it to the user.
 
 ##Action on the domains
-* [ ] Create a new domain from the UIPlugin
-* [ ] Remove a domain from the UIPlugin
-* [ ] Edit a domain from the UIPlugin
+* [X] Create a new domain from the UIPlugin
+* [X] Remove a domain from the UIPlugin
+* [X] Edit a domain from the UIPlugin
 
 #Servlet Pre-Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first version of the servlet who is able to execute some command using the CLI of the Engine-Domain throught an API.
