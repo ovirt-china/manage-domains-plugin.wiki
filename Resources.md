@@ -43,6 +43,7 @@ _Here we are collecting all the external sources that helped us to develop the p
 ## API Design
 * [List of HTTP Status Codes](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 * [JSONP Wikipedia](http://en.wikipedia.org/wiki/JSONP)
+* [JSONP Uses (StackOverflow)](http://stackoverflow.com/questions/18676085/angularjs-jsonp-sending-data)
 
 # Ovirt Engine
 * [Official Website](http://www.ovirt.org/Home)
