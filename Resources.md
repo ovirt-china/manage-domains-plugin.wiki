@@ -17,6 +17,8 @@ _Here we are collecting all the external sources that helped us to develop the p
 
 ### AngularJS & HTTP Requests
 * [Tutorial on Jenkov.com](http://tutorials.jenkov.com/angularjs/ajax.html)
+* [JSONP Wikipedia](http://en.wikipedia.org/wiki/JSONP)
+* [JSONP Uses (StackOverflow)](http://stackoverflow.com/questions/18676085/angularjs-jsonp-sending-data)
 
 ## Web Messaging HTML 5
 * [Web Messaging Article on Wikipedia](http://en.wikipedia.org/wiki/Web_Messaging)
@@ -42,8 +44,7 @@ _Here we are collecting all the external sources that helped us to develop the p
 
 ## API Design
 * [List of HTTP Status Codes](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
-* [JSONP Wikipedia](http://en.wikipedia.org/wiki/JSONP)
-* [JSONP Uses (StackOverflow)](http://stackoverflow.com/questions/18676085/angularjs-jsonp-sending-data)
+* [JSONP with Jackson](http://docs.jboss.org/resteasy/docs/3.0-beta-5/userguide/html/json.html#JSONP_Support)
 
 # Ovirt Engine
 * [Official Website](http://www.ovirt.org/Home)
