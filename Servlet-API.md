@@ -3,7 +3,7 @@ We are defining here the complete set of the actions allowed by the API of the e
 
 **:fast_forward: Fast Access**
 
-| [List](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#list) | [Add](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#add) | [Delete](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#delete) | [Edit](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#edit) |
+| [List](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#list-top) | [Add](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#add-top) | [Delete](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#delete-top) | [Edit](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API#edit-top) |
 | -----|-----|--------|------|
 
 # Available actions:
