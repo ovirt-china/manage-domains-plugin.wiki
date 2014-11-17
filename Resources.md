@@ -42,6 +42,7 @@ _Here we are collecting all the external sources that helped us to develop the p
 
 ## API Design
 * [List of HTTP Status Codes](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+* [JSONP Wikipedia](http://en.wikipedia.org/wiki/JSONP)
 
 # Ovirt Engine
 * [Official Website](http://www.ovirt.org/Home)
