@@ -1,4 +1,4 @@
-#Full Plugin Pre-Alpha ![Progress Bar](http://progressed.io/bar/100)
+#Plugin Pre-Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first working version of the plugin. Therefore, we will focus on the communication between the UIPlugin and the Servlet.
 
 ##List the domains
