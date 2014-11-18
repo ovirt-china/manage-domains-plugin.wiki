@@ -8,6 +8,7 @@
 1. Copy all what is inside the `/UIPlugin` directory in the repo to the `/usr/share/ovirt-engine/ui-plugins` directory of your machine.
 2. Write the address of the ovirt-engine server at the of the file `plugin.js` here : `allowedMessageOrigins: ['https://0.0.0.0']`
 3. Write the address of the Jboss servlet running the API at the beginning of the file `ajax.js` here : `app.value('URL', 'https://0.0.0.0:8443/engineManageDomains');`
+4. Copy the file [ovirt-plugin-emd.conf](https://raw.githubusercontent.com/eayun/UIPlugin-Engine-Manage-Domains/master/ovirt-plugin-emd.conf) in the folder `/etc/httpd/conf.d` and run `service httpd restart`.
 
 ###Resources
 * [Documentation about the UIPlugins](http://www.ovirt.org/Features/UIPlugins)
