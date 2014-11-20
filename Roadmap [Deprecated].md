@@ -6,6 +6,8 @@ The goal of this version is to release an Alpha Version which is working well wi
 
 [:golf: Milestone v0.4](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/milestones/Alpha%20Release%20(v0.4))
 
+:pushpin: [Release of the v0.4](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/releases/tag/v0.4)
+
 #Plugin Pre-Alpha ![Progress Bar](http://progressed.io/bar/100)
 The goal of this version is to release a first working version of the plugin. Therefore, we will focus on the communication between the UIPlugin and the Servlet.
 
