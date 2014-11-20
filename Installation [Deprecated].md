@@ -2,7 +2,8 @@
 |---|
 
 -----------
-You can use this installation procedure from the version 0.1 to 0.3
+|:bulb: You can use this installation procedure from the version 0.1 to 0.3|
+|---|
 
 #Deploying the UIPlugin
 1. Copy all what is inside the directory `/UIPlugin` to the directory `/usr/share/ovirt-engine/ui-plugins` on the ovirt-engine server.
