@@ -1,8 +1,8 @@
-**[WORK IN PROGRESS]**
+|**:warning: The installation process is now short enough to be detailed in the Release Note or in the Readme. Please refer to the Release Note of the version you want to use in order to install it.**|
+|---|
 
-> _As the project is still in an early stage of development, we are not able to precisely describe the installation process._
-
-> _However, it will come with the first functional release. So stay tuned and look at the [Roadmap](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Roadmap) to know more._
+-----------
+You can use this installation procedure from the version 0.1 to 0.3
 
 #Deploying the UIPlugin
 1. Copy all what is inside the directory `/UIPlugin` to the directory `/usr/share/ovirt-engine/ui-plugins` on the ovirt-engine server.
