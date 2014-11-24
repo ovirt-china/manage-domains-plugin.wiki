@@ -3,6 +3,7 @@ _Here we are collecting all the external sources that helped us to develop the p
 # Engine Manage Domains
 * [Short Documentation about the tool](http://www.ovirt.org/OVirt_engine_tools#engine-manage-domains)
 * [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation)
+* [Source Code](https://github.com/derekhiggins/ovirt-engine/blob/cb843cbe154a4e8a5ec7cd2deeb45330f21bbd9a/backend/manager/modules/utils/src/main/java/org/ovirt/engine/core/utils/kerberos/ManageDomains.java)
 
 # UIPlugins in oVirt
 * [Documentaiton about UI Plugin](http://www.ovirt.org/Features/UIPlugins)
