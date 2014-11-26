@@ -23,6 +23,7 @@ _Here we are collecting all the external sources that helped us to develop the p
 
 ### AngularJS Multilingual Support
 * [Tutorial on Novanet](http://blog.novanet.no/creating-multilingual-support-using-angularjs/)
+* [angular-translate](http://www.ng-newsletter.com/posts/angular-translate.html)
 
 ## Web Messaging HTML 5
 * [Web Messaging Article on Wikipedia](http://en.wikipedia.org/wiki/Web_Messaging)
