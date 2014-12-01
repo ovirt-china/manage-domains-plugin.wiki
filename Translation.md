@@ -10,12 +10,14 @@ The language is chosen on the default browser language and not on the language d
 
 #### Supported Languages
 
-* :gb: English
+* :gb: English _[Default]_
 * :cn: Chinese
 
 **N.B.** The answers of the API are still in English and so the messages displayed in the browser are pre-generated ones. To get the precise message send by the API, you should check them in the browser console.
 
-# Label Name and Translations
+# Label Names and Translations
+:bulb: _Some of the messages where the {domain-name} has to be inserted are split in two._
+
 ## General
 | Label Name   | English       | 中国    |
 | -------------|---------------|---------|
