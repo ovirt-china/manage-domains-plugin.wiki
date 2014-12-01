@@ -1,3 +1,6 @@
+|**:warning: The actual system allowing the plugin to handle multiple languages is a custom solution build quickly to answer the need of our Chinese users while dealing with the restriction of the oVirt's UIplugins. In the future versions, we will have to switch to something less specific as for example [angular-translate](https://github.com/angular-translate/angular-translate).**|
+|----|
+
 ### General
 | Label Name   | English       | 中国    |
 | -------------|---------------|---------|
