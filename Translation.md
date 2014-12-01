@@ -1,19 +1,34 @@
 |**:warning: The actual system allowing the plugin to handle multiple languages is a custom solution build quickly to answer the need of our Chinese users while dealing with the restriction of the oVirt's UIplugins. In the future versions, we will have to switch to something less specific as for example [angular-translate](https://github.com/angular-translate/angular-translate).**|
 |----|
 
-### General
+# Description
+We build a simple multilingual support based on the solution provided by [Hallstein Brøtan](https://twitter.com/hallstein82) on his post: [Creating multilingual support using AngularJS](http://blog.novanet.no/creating-multilingual-support-using-angularjs/).
+
+Due to the fact oVirt's UIPlugins doesn't seems to support static files, most of the translations are in the js file `translations.js` except for the answers from the API which are with the requests in the file `ajax.js`.
+
+The language is chosen on the default browser language and not on the language define by the user in oVirt. This is due to the fact that the UIPlugin can't access the language parameter in the oVirt URL.
+
+#### Supported Languages
+
+* :gb: English
+* :cn: Chinese
+
+**N.B.** The answers of the API are still in English and so the messages displayed in the browser are pre-generated ones. To get the precise message send by the API, you should check them in the browser console.
+
+# Label Name and Translations
+## General
 | Label Name   | English       | 中国    |
 | -------------|---------------|---------|
 | `TAB_NAME`     | Domains       | 域名    |
 | `PROCESSING`   | Processing... | 处理... |
 
-### Menu
+## Menu
 | Label Name          | English   | 中国  |
 | --------------------|-----------|-------|
 | `BTN_ADD_LABEL`     | Add       | 添加  |
 | `BTN_REFRESH_LABEL` | Refresh   | 刷新  |
 
-### Table
+## Table
 | Label Name               | English               | 中国      |
 | -------------------------|-----------------------|-----------|
 | `TABLE_DOMAIN_LABEL`     | Domain                | 域        |
@@ -23,7 +38,7 @@
 | `TABLE_BTN_EDIT_LABEL`   | Edit                  | 编辑      |
 | `TABLE_BTN_REMOVE_LABEL` | Delete                | 删除      |`
 
-### Notification Messages
+## Notification Messages
 | Label Name                   | English   | 中国     |
 | -----------------------------|-----------|----------|
 | `NOTIFICATION_WELCOME`       | Thanks for using this plugin. All the code is on GitHub. If you have any suggestion please open an issue on GitHub. | 感谢您使用这个插件。所有的代码是在GitHub上。如果您有任何建议，请在GitHub上提一个issue。|
@@ -54,7 +69,7 @@
 | `NOTIFICATION_EDIT_SUCCESS` | The domain _{domain-name}_ has been edited successfully. | 域_{domain-name}_。|
 | `NOTIFICATION_EDIT_FAILED` | Impossible to edit the domain _{domain-name}_. | 无法编辑域_{domain-name}_。|
 
-### Add Dialog
+## Add Dialog
 | Label Name   | English   | 中国     |
 | -------------|-----------|----------|
 | `DIALOG_ADD_TITLE` | Add Domain | 添加域 |
@@ -80,7 +95,7 @@
 | `DIALOG_ADD_FORM_PASSWORDFILE_HELP` | A file containing the password. [Use the absolute path of the file on the machine] | 包含密码的文件。 [使用本机上的文件的绝对路径] |
 | `DIALOG_ADD_FORM_ERROR_MSG` | Domain, Provider, User and PasswordFile are requiered input. Please fill them correctly ! | 需要输入域，供应商，用户和密码文件。请正确填写他们！ |
 
-### Edit Dialog
+## Edit Dialog
 | Label Name   | English   | 中国     |
 | -------------|-----------|----------|
 | `DIALOG_EDIT_TITLE` | Edit | 编辑 |
@@ -104,7 +119,7 @@
 | `DIALOG_EDIT_FORM_PASSWORDFILE_HELP` | A file containing the password. [Use the absolute path of the file on the machine] | 包含密码的文件。 [使用本机上的文件的绝对路径] |
 | `DIALOG_EDIT_FORM_ERROR_MSG` | Your form is not correct ! Please precise a valid absolute path to the file containing the password. | 您的格式不正确！请将正确的路径写到包含密码的文件中。 |
 
-### Delete Dialog
+## Delete Dialog
 | Label Name   | English   | 中国     |
 | -------------|-----------|----------|
 | `DIALOG_DELETE_HELP` | Are you sure you want to delete the domain _{domain-name}_ ? | 你确定要删除域_{domain-name}_？ |
