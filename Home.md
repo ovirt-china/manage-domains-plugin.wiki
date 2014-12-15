@@ -4,8 +4,9 @@ The Engine-Manage-Domains Plugin is a UI Plugin for oVirt. It integrates an Auth
 
 This plugin is developped to be integrated in EayunOS v4.1 as a customer request.
 
-See the progression on the [Roadmap](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Roadmap).
-
-Check the [Resources](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Resources) we used.
+See the progression using the [Milestones](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/milestones).
 
 You can also visit the [official web page](http://ovirt-china.org/mediawiki/index.php/Domain_Management_through_webadmin) on oVirt中国 (oVirt China).
+
+![Screenshot of the Plugin](https://raw.githubusercontent.com/eayun/UIPlugin-Engine-Manage-Domains/master/Mockup/mockup-emd-tab.png)
+<p align="center">Screenshot of the Plugin</p>
