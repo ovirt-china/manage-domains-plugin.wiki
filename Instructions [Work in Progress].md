@@ -37,8 +37,9 @@ The `Table of Domains` contains all the informations about the different domains
 1. The `Domain` name.  
 2. The `Username` in the domain associate with the oVirt-Engine.  
 3. The `Actions` the user can perform on the domains :  
- a. The `Edit` button to edit parameters of the domain.  
- b. The `Delete` button to remove the domain.
+
+  a. The `Edit` button to edit parameters of the domain.  
+  b. The `Delete` button to remove the domain.
 
 ![](https://raw.githubusercontent.com/eayun/UIPlugin-Engine-Manage-Domains/master/Mockup/wiki-pictures/table-area.png)<p align="center">*The Different Areas of the Table of Domains*</p>
 
