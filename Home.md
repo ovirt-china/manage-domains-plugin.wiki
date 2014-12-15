@@ -1,8 +1,10 @@
 # Introduction
 
-The Engine-Manage-Domains Plugin is a UI Plugin for oVirt. It integrates an Authentification Domains Controller in oVirt's WebAdmin. It permits users to add/edit/delete/validate/list Authentication Domains without using Command-line Interface.
+The Engine-Manage-Domains Plugin is a UI Plugin for oVirt.  
 
-This plugin is developped to be integrated in EayunOS v4.1 as a customer request.
+It integrates an Authentification Domains Controller in oVirt's WebAdmin. It permits users to add/edit/delete/validate/list Authentication Domains without using Command-line Interface.
+
+This plugin is developped to be integrated in [EayunOS](http://www.eayun.cn/zh_CN/product-center/eayun-os/) v4.1 as a customer request.
 
 See the progression using the [Milestones](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/milestones).
 
