@@ -1,4 +1,4 @@
-|**:warning: First, be sure you installed correctly the plugin by following the Installation process on the [Release Notes](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/releases).**|
+|**:warning: First, be sure you installed correctly the plugin by following the [Installation Process](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Installation).**|
 |----|
 
 ##### 1. Click on the `Add` button in the `Menu Bar`.
