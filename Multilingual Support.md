@@ -1,12 +1,12 @@
-|**:warning: The actual system allowing the plugin to handle multiple languages is a custom solution build quickly to answer the need of our Chinese users while dealing with the restriction of the oVirt's UIplugins. In the future versions, we will have to switch to something less specific as for example [angular-translate](https://github.com/angular-translate/angular-translate).**|
+|**:warning: The actual system allowing the plugin to handle multiple languages is a custom solution build quickly to answer the need of our Chinese users while dealing with the restriction of the oVirt's UI Plugins. In the future versions, we will have to switch to something less specific as for example [angular-translate](https://github.com/angular-translate/angular-translate).**|
 |----|
 
 # Description
 We build a simple multilingual support based on the solution provided by [Hallstein Brøtan](https://twitter.com/hallstein82) on his post: [Creating multilingual support using AngularJS](http://blog.novanet.no/creating-multilingual-support-using-angularjs/).
 
-Due to the fact oVirt's UIPlugins doesn't seems to support static files, most of the translations are in the js file `translations.js` except for the answers from the API which are with the requests in the file `ajax.js`.
+Due to the fact oVirt's UI Plugins doesn't seems to support static files, most of the translations are in the js file `translations.js` except for the answers from the API which are with the requests in the file `ajax.js`.
 
-The language is chosen on the default browser language and not on the language define by the user in oVirt. This is due to the fact that the UIPlugin can't access the language parameter in the oVirt URL.
+The language is chosen on the default browser language and not on the language define by the user in oVirt. This is due to the fact that the UI Plugin can't access the language parameter in the oVirt URL.
 
 #### Supported Languages
 
