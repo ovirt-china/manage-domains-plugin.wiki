@@ -5,7 +5,7 @@
 
 ![Click on the Add button](https://raw.githubusercontent.com/eayun/UIPlugin-Engine-Manage-Domains/master/Mockup/wiki-pictures/plugin-add-1.png)
 
-##### 2. The `Add Dialog` is appearing.
+##### 2. The `Add Dialog` is as follow : 
 
 ![The Add Dialog](https://raw.githubusercontent.com/eayun/UIPlugin-Engine-Manage-Domains/master/Mockup/wiki-pictures/plugin-add-2.png)
 
@@ -16,21 +16,9 @@ Here are the description of all the fields:
 | Field      | Description                                                                |
 |------------|----------------------------------------------------------------------------|
 | `Domain`   | The domain you want to add.                                                |
-| `Provider` | The LDAP provider type¹ of server used for the domain.                     |
+| `Provider` | The LDAP provider type of server used for the domain.                     |
 | `User`     | The domain user.                                                           |
 | `Password` | The password to manage the domain (You can use the Password File instead). |
-
-
-¹ The LDAP provider type of server used for the domain, can be one of :
-
-
-| Type  | Descripion                  |
-|-------|-----------------------------|
-| ad    | Microsoft Active Directory  |
-| ipa   | freeIPA                     |
-| rhds  | Red Hat Directory Server    |
-| itds  | IBM Tivoli Directory Server |
-| oldap | OpenLDAP                    |
 
 **Advanced Parameters**
 
@@ -57,3 +45,8 @@ If everything worked correctly, you should see a notification of the success. If
 ![Successful Notification](https://raw.githubusercontent.com/eayun/UIPlugin-Engine-Manage-Domains/master/Mockup/wiki-pictures/plugin-add-5.png)
 
 Otherwise, you will see a notification of the failure. If you want more information about the failure check your [browser console](http://webmasters.stackexchange.com/questions/8525/how-to-open-the-javascript-console-in-different-browsers).
+
+##### 6. Restart the Engine
+OVirt Engine restart is required in order for the changes to take place :   
+ 1. Connect to the machine using ssh
+ 2. Enter `service ovirt-engine restart`
