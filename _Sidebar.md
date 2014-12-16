@@ -12,7 +12,6 @@
 - [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation)
 - [Servlet API](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API)
 - [Multilingual Support](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Multilingual-Support)
-- [Resources](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Resources)
 
 [Roadmap](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/milestones)
 
