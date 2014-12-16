@@ -1,3 +1,6 @@
+|**:bulb: This description is valid for v0.5.0 and above.**|
+|----|
+
 # Introduction
 We are defining here the complete set of the actions allowed by the API of the engineManageDomains Servlet. This API is based on the [engine-manage-domains CLI](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation).
 
@@ -72,6 +75,7 @@ To give all the needed information, `PUT /domains/{domain-name}` must be send wi
 | `domain`         | URL/IP        | Required      | The domain to add.                                 |
 | `provider`       | Abbr.¹        | Required      | The LDAP provider type¹ of server used for the domain. |
 | `user`           | String        | Required      | The domain user.                                   |
+| `password`       | String        | Required²     | The password to manage the domain.                 |
 | `addPermissions` | boolean       | `false`       | Add engine superuser permissions to the user.      |
 | `configFile`     | Absolute Path | `""`          | Use the given alternate configuration file.        |
 | `ldapServers`    | String        | `""`          | A comma delimited list of LDAP servers to be set to the domain. |
@@ -87,7 +91,7 @@ To give all the needed information, `PUT /domains/{domain-name}` must be send wi
 | itds      | IBM Tivoli Directory Server |
 | oldap     | OpenLDAP                    |
 
-² Because it is the only solution in the current version. (cf. [issue #4](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/issues/4))
+² You can choose either to send directly the password in the PUT request or to give an absolute path of a file where the password is located.
 
 ### Response
 
@@ -107,11 +111,12 @@ PUT /domains/domain1
    "domain": "domain1",
    "provider": "ipa",
    "user": "usename@domain1",
+   "password": "qwerty123"
    "addPermissions": false,
    "configFile": "",
    "ldapServers": "",
    "resolveKdc": false,
-   "passwordFile": "/usr/share/password.txt"
+   "passwordFile": ""
 }
 
 ----Answer----
@@ -161,6 +166,7 @@ To give all the needed information, `PUT /domains/{domain-name}/edit` must be se
 | `domain`         | URL/IP        | Required      | The domain to add.                                 |
 | `provider`       | Abbr.¹        | `""`          | The LDAP provider type¹ of server used for the domain. |
 | `user`           | String        | `""`          | The domain user.                                   |
+| `password`       | String        | Required²     | The password to manage the domain.                 |
 | `addPermissions` | boolean       | `false`       | Add engine superuser permissions to the user.      |
 | `configFile`     | Absolute Path | `""`          | Use the given alternate configuration file.        |
 | `ldapServers`    | String        | `""`          | A comma delimited list of LDAP servers to be set to the domain. |
@@ -176,7 +182,7 @@ To give all the needed information, `PUT /domains/{domain-name}/edit` must be se
 | itds      | IBM Tivoli Directory Server |
 | oldap     | OpenLDAP                    |
 
-² Because it is the only solution in the current version. (cf. [issue #4](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/issues/4))
+² You can choose either to send directly the password in the PUT request or to give an absolute path of a file where the password is located.
 
 ### Response
 
@@ -196,6 +202,7 @@ PUT /domains/domain1/edit
    "domain": "domain1",
    "provider": "",
    "user": "",
+   "password": "qwerty123"
    "addPermissions": false,
    "configFile": "",
    "ldapServers": "",
