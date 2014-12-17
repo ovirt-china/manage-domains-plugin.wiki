@@ -1,5 +1,3 @@
-# Introduction
-
 The Engine-Manage-Domains Plugin is a UI Plugin for oVirt.  
 
 It integrates an Authentification Domains Controller in oVirt's WebAdmin. It permits users to add/edit/delete/validate/list Authentication Domains without using Command-line Interface.
