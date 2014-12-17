@@ -4,7 +4,6 @@
 <p align="center">The Architecture of the Plugin</p>
 
 ## User Interface
-
 The User Interface called `EMD UI Plugin` on the diagram is a serie of html pages to manage the domains through a dedicated tab in the oVirt WebAdmin. It also sends requests to its dedicated API and display responses from it.
 
 The UI is based on the [AngularJS v1.3.0](https://docs.angularjs.org) Javascript Framework and the [Patternfly v1.0.5](https://www.patternfly.org/) CSS Framework.
@@ -17,13 +16,10 @@ You can find all the UI code in the folder [`/UIPlugin-Engine-Manage-Domains/UIP
 <p align="center">Screenshot of the Plugin Main Tab</p>
 
 # API
+The API is based on a Java Servlet build on [RESTEasy 2.3.1.GA](http://resteasy.jboss.org/). It is translating the API requests in shell command to interact with the engine-manage-domains tool.
 
-The API is based on a Java Servlet build on [RESTEasy 2.3.1.GA](http://resteasy.jboss.org/). If you want 
+If you want more information about the API, please read the wiki page: [Servlet API](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/Servlet-API)
 
-ManageDomain UI Plugin: a serise of html based pages, providing UI for manage domains, and send manage domains requests from client machines to the ManageDomain service
-ManageDomain service: servlet based services, providing API for Manage domains, achieve doamins management by invoking native engine-manage-domains command line.
+You can find all the API code in the folder [`/UIPlugin-Engine-Manage-Domains/Servlet`](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/tree/master/Servlet).
 
 # Backend
-
-## Password Input
-Due to design of the Engine-Manage-Domains CLI, when a user enter a password in the UIPlugin, the Servlet create a passwordFile to input it to the CLI. The new passwordFile has a random name of 10 characters followed by the extension .txt and is delete after the command is completed.
