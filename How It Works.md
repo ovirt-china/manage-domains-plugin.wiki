@@ -1,4 +1,4 @@
-# Architecture
+This plugin is a web interface to interact with the [engine-manage-domains](http://www.ovirt.org/OVirt_engine_tools#engine-manage-domains) tool. It is composed of two distinct parts: the User Interface and the API.
 
 ![Architecture EMD Plugin](https://raw.githubusercontent.com/eayun/UIPlugin-Engine-Manage-Domains/master/Mockup/wiki-pictures/Diagram-Architecture-emd-plugin.png)
 <p align="center">The Architecture of the Plugin</p>
