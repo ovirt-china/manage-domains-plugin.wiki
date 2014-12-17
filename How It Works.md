@@ -23,3 +23,6 @@ If you want more information about the API, please read the wiki page: [Servlet 
 You can find all the API code in the folder [`/UIPlugin-Engine-Manage-Domains/Servlet`](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/tree/master/Servlet).
 
 # Backend
+The API is communicating with the [engine-manage-domains](http://www.ovirt.org/OVirt_engine_tools#engine-manage-domains) tool developed by the official oVirt Team.
+
+If you want more precision about this oVirt Engine Tool, please read the following wiki page: [CLI Documentation](https://github.com/eayun/UIPlugin-Engine-Manage-Domains/wiki/CLI-Documentation)
